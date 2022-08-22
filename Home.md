@@ -1,4 +1,8 @@
 ```
+|   Multi_Backtester.py
+|   Multi_Trader.py
+|   Portfolio_Backtester.py
+|
 +---BetSize
 |       AverageBetSizing.py
 |       SimpleBetSizing.py
@@ -8,15 +12,10 @@
 |   |   parameter.json
 |   |
 |   \---cfgs
-+---Engine
-|   |   Multi_Backtester.py
-|   |   Multi_Trader.py
-|   |   Portfolio_Backtester.py
-|   |
-|   \---Core
-|           Backtest.py
-|           BinanceTrader.py
-|           World.py
++---Core
+|       Backtest.py
+|       BinanceTrader.py
+|       World.py
 |
 +---Label
 |       Label.py
@@ -25,6 +24,10 @@
 +---Model
 |       Bagging.py
 |       ModelGenerator.py
+|
++---Preprocessor
+|       CUMSUMPreprocessor.py
+|       Preprocessor.py
 |
 +---Result
 |   +---Backtest_result
