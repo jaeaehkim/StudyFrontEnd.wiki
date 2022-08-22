@@ -1,15 +1,4 @@
 ```
-+---.idea
-|   |   .gitignore
-|   |   misc.xml
-|   |   ML-Based Trading Engine.iml
-|   |   modules.xml
-|   |   workspace.xml
-|   |
-|   \---inspectionProfiles
-|           profiles_settings.xml
-|           Project_Default.xml
-|
 +---BetSize
 |       AverageBetSizing.py
 |       SimpleBetSizing.py
